@@ -1,0 +1,10 @@
+ImageView 一共有如下几种 ScaleType 属性：
+
+* MATRIX
+* FIT_XY
+* FIT_START
+* FIT_CENTER
+* FIT_END
+* CENTER
+* CENTER_CROP
+* CENTER_INSID
